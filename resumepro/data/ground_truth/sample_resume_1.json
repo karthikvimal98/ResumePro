@@ -1,0 +1,30 @@
+{
+  "source_file": "sample_resume_1.txt",
+  "annotations": [
+    {
+      "chunk_index": 0,
+      "text": "Jane Smith ... EDUCATION ... Stanford ... Berkeley",
+      "label": "education"
+    },
+    {
+      "chunk_index": 1,
+      "text": "EXPERIENCE Senior Software Engineer Google Inc.",
+      "label": "experience"
+    },
+    {
+      "chunk_index": 2,
+      "text": "Software Engineer Intern Meta Platforms",
+      "label": "experience"
+    },
+    {
+      "chunk_index": 3,
+      "text": "PROJECTS DistributedKV ChatBot-RAG",
+      "label": "projects"
+    },
+    {
+      "chunk_index": 4,
+      "text": "SKILLS Programming Languages Python Go Rust",
+      "label": "skills"
+    }
+  ]
+}

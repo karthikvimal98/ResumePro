@@ -1,0 +1,52 @@
+Jane Smith
+Phoenix, AZ, USA
++1 (555) 123-4567 | jane.smith@gmail.com | linkedin.com/in/janesmith
+
+
+
+EDUCATION
+Master of Science, Computer Science
+Stanford University | Stanford, CA
+Sep 2022 - Jun 2024 | GPA: 3.9 / 4.0
+
+Bachelor of Engineering, Information Technology
+University of California, Berkeley | Berkeley, CA
+Sep 2018 - May 2022 | GPA: 3.7 / 4.0
+
+
+
+EXPERIENCE
+Senior Software Engineer
+Google Inc. | Mountain View, CA
+Jul 2024 - Present
+- Architected distributed search ranking pipeline serving 100M+ daily queries
+- Reduced p99 latency by 40% through Bigtable schema redesign
+- Led team of 4 engineers on cross-functional ML infrastructure project
+
+
+
+Software Engineer Intern
+Meta Platforms | Menlo Park, CA
+Jun 2023 - Aug 2023
+- Built React dashboard for ad performance analytics used by 200+ internal teams
+- Migrated legacy GraphQL endpoints to gRPC, improving throughput 60%
+
+
+
+PROJECTS
+DistributedKV: Raft-based Key-Value Store
+- Implemented Raft consensus algorithm in Go, supporting 5-node clusters
+- Achieved 99.99% availability under simulated network partitions
+
+ChatBot-RAG: Retrieval-Augmented Q&A System
+- Built RAG system using LangChain, Pinecone, and OpenAI GPT-4
+- Achieved 92% answer accuracy on internal benchmark dataset
+
+
+
+SKILLS
+Programming Languages: Python, Go, Rust, TypeScript, Java, C++
+Frameworks: React, Node.js, FastAPI, Django, Spring Boot
+Databases: PostgreSQL, MongoDB, Redis, Bigtable
+Cloud: AWS (EC2, Lambda, S3), GCP (BigQuery, Cloud Run), Kubernetes
+Tools: Docker, Terraform, Git, Jenkins, Datadog

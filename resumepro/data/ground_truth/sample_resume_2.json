@@ -1,0 +1,25 @@
+{
+  "source_file": "sample_resume_2.txt",
+  "annotations": [
+    {
+      "chunk_index": 0,
+      "text": "David Chen Austin TX SUMMARY Backend engineer",
+      "label": "summary"
+    },
+    {
+      "chunk_index": 1,
+      "text": "EXPERIENCE Staff Software Engineer Datadog",
+      "label": "experience"
+    },
+    {
+      "chunk_index": 2,
+      "text": "Senior Software Engineer Stripe EDUCATION MIT",
+      "label": "experience"
+    },
+    {
+      "chunk_index": 3,
+      "text": "CERTIFICATIONS AWS Certified SKILLS Languages Go Python",
+      "label": "skills"
+    }
+  ]
+}

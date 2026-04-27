@@ -1,0 +1,48 @@
+David Chen
+Austin, TX, USA | +1 (555) 987-6543 | david.chen@gmail.com
+linkedin.com/in/davidchen | github.com/dchen
+
+
+
+SUMMARY
+Backend engineer with 5 years building scalable distributed systems. Passionate about
+infrastructure, observability, and developer productivity tooling.
+
+
+
+EXPERIENCE
+Staff Software Engineer
+Datadog Inc. | New York, NY
+Jan 2023 - Present
+- Designed event-driven metric ingestion pipeline processing 2B events/day
+- Reduced operational cost by $1.2M/year through Kafka partition optimization
+- Mentored 6 junior engineers; led architecture review board for backend org
+
+
+
+Senior Software Engineer
+Stripe | San Francisco, CA
+May 2020 - Dec 2022
+- Built fraud detection feature store serving 50K predictions/sec
+- Owned PCI DSS compliance audit for payments infrastructure team
+
+
+
+EDUCATION
+Bachelor of Science, Electrical Engineering and Computer Science
+Massachusetts Institute of Technology | Cambridge, MA
+Sep 2015 - May 2019 | GPA: 3.8 / 4.0
+
+
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Professional (2023)
+Certified Kubernetes Administrator (CKA) (2022)
+
+
+
+SKILLS
+Languages: Go, Python, Rust, Java, SQL
+Infrastructure: Kubernetes, Terraform, AWS, GCP, Kafka
+Databases: PostgreSQL, Cassandra, ClickHouse, Redis
+Observability: Datadog, Prometheus, OpenTelemetry, Grafana
